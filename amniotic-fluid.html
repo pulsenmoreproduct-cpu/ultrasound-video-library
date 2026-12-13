@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081034">
+    <meta name="description" content="Amniotic fluid ultrasound videos in the Pulsenmore clinical library.">
+    <title>Amniotic Fluid | Pulsenmore Clinical Library</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="video-search.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Pulsenmore home">
+            <img class="brand-logo" src="assets/logo.png" alt="Pulsenmore">
+            <span class="brand-divider" aria-hidden="true"></span>
+            <span class="brand-label">Clinical Library</span>
+        </a>
+        <span class="header-note"><span class="status-dot" aria-hidden="true"></span> Ultrasound video library</span>
+    </header>
+    <main class="detail-main">
+        <a class="back-link" href="index.html">All categories</a>
+        <section class="detail-heading">
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> FETAL ASSESSMENT / COLLECTION 03</p>
+            <h1>Amniotic Fluid</h1>
+            <p>Browse amniotic fluid assessment views and clinical examples.</p>
+            <p class="category-video-summary" data-video-category="Amniotic Fluid"></p>
+        </section>
+        <section class="afv-filter" aria-label="Amniotic fluid filters">
+            <button class="afv-reset" id="afv-reset" type="button">Reset choices</button>
+            <form class="afv-picker" id="afv-filters" aria-labelledby="afv-picker-title">
+                <p class="afv-step-label">CHOOSE ONE OPTION IN EACH GROUP</p>
+                <h2 id="afv-picker-title">Filter amniotic fluid videos</h2>
+                <div class="afv-picker-grid">
+                    <fieldset class="afv-choice-group">
+                        <legend>AFV category</legend>
+                        <div class="afv-options">
+                            <label class="afv-option">
+                                <input class="afv-choice-input" type="radio" name="afvStatus" value="normal">
+                                <span>Normal AFV</span>
+                            </label>
+                            <label class="afv-option">
+                                <input class="afv-choice-input" type="radio" name="afvStatus" value="abnormal">
+                                <span>Abnormal AFV</span>
+                            </label>
+                        </div>
+                    </fieldset>
+                    <fieldset class="afv-choice-group">
+                        <legend>Location</legend>
+                        <div class="afv-options">
+                            <label class="afv-option">
+                                <input class="afv-choice-input" type="radio" name="location" value="meir">
+                                <span>Meir</span>
+                            </label>
+                            <label class="afv-option">
+                                <input class="afv-choice-input" type="radio" name="location" value="blcu">
+                                <span>Beilinson (BLCU)</span>
+                            </label>
+                        </div>
+                    </fieldset>
+                    <fieldset class="afv-choice-group">
+                        <legend>Scan type</legend>
+                        <div class="afv-options">
+                            <label class="afv-option">
+                                <input class="afv-choice-input" type="radio" name="scanType" value="ag">
+                                <span>AG</span>
+                            </label>
+                            <label class="afv-option">
+                                <input class="afv-choice-input" type="radio" name="scanType" value="cg">
+                                <span>CG</span>
+                            </label>
+                        </div>
+                    </fieldset>
+                </div>
+                <p class="afv-selection-status" id="afv-selection-status" aria-live="polite">Choose one option in each group to view matching videos.</p>
+            </form>
+
+            <div class="afv-step afv-results" id="afv-ag-meir-normal">
+                <a class="afv-back" href="#afv-filters">Back to filters</a>
+                <p class="afv-step-label">AG / MEIR / NORMAL AFV</p>
+                <h2>Normal AFV</h2>
+                <div class="collection-grid" aria-label="Normal AFV video collections">
+                    <a class="video-card" href="meirs-case-study.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/meirs-case-study.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">AG / MEIR / NORMAL AF</span>
+                            <span class="video-card-title">Meirs Case Study</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="afv-step afv-results" id="afv-ag-meir-abnormal">
+                <a class="afv-back" href="#afv-filters">Back to filters</a>
+                <p class="afv-step-label">AG / MEIR / ABNORMAL AFV</p>
+                <h2>Abnormal AFV</h2>
+                <div class="afv-pending">The Abnormal AFV clip mapping has not been confirmed yet.</div>
+            </div>
+
+            <div class="afv-step afv-results" id="afv-ag-blcu-normal">
+                <a class="afv-back" href="#afv-filters">Back to filters</a>
+                <p class="afv-step-label">AG / BEILINSON (BLCU) / NORMAL AFV</p>
+                <h2>Normal AFV</h2>
+                <div class="collection-grid" aria-label="Normal AFV video collections">
+                    <a class="video-card" href="blcus-003.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/blcus-003.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">AG / BEILINSON (BLCU) / NORMAL AF</span>
+                            <span class="video-card-title">BLCUS-003</span>
+                        </span>
+                    </a>
+                    <a class="video-card" href="blcus-008.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/blcus-008.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">AG / BEILINSON (BLCU) / NORMAL AF</span>
+                            <span class="video-card-title">BLCUS - 008</span>
+                        </span>
+                    </a>
+                    <a class="video-card" href="blcus-028-ag.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/blcus-028-ag.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">AG / BEILINSON (BLCU) / NORMAL AF</span>
+                            <span class="video-card-title">BLCUS – 028 AG</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="afv-step afv-results" id="afv-ag-blcu-abnormal">
+                <a class="afv-back" href="#afv-filters">Back to filters</a>
+                <p class="afv-step-label">AG / BEILINSON (BLCU) / ABNORMAL AFV</p>
+                <h2>Abnormal AFV</h2>
+                <div class="collection-grid" aria-label="Abnormal AFV video collections">
+                    <a class="video-card" href="blcus-024.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/blcus-024.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">AG / BEILINSON (BLCU) / ABNORMAL AF</span>
+                            <span class="video-card-title">BLCUS - 024</span>
+                        </span>
+                    </a>
+                    <a class="video-card" href="blcus-029.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/blcus-029.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">AG / BEILINSON (BLCU) / ABNORMAL AF</span>
+                            <span class="video-card-title">BLCUS - 029</span>
+                        </span>
+                    </a>
+                    <a class="video-card" href="blcus-016.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/blcus-016.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">AG / BEILINSON (BLCU) / ABNORMAL AF</span>
+                            <span class="video-card-title">BLCUS - 016</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="afv-step afv-results" id="afv-cg-meir-normal">
+                <a class="afv-back" href="#afv-filters">Back to filters</a>
+                <p class="afv-step-label">CG / MEIR / NORMAL AFV</p>
+                <h2>Normal AFV</h2>
+                <div class="afv-pending">The CG / Meir video mapping has not been confirmed yet.</div>
+            </div>
+
+            <div class="afv-step afv-results" id="afv-cg-meir-abnormal">
+                <a class="afv-back" href="#afv-filters">Back to filters</a>
+                <p class="afv-step-label">CG / MEIR / ABNORMAL AFV</p>
+                <h2>Abnormal AFV</h2>
+                <div class="afv-pending">The CG / Meir video mapping has not been confirmed yet.</div>
+            </div>
+
+            <div class="afv-step afv-results" id="afv-cg-blcu-normal">
+                <a class="afv-back" href="#afv-filters">Back to filters</a>
+                <p class="afv-step-label">CG / BEILINSON (BLCU) / NORMAL AFV</p>
+                <h2>Normal AFV</h2>
+                <div class="collection-grid" aria-label="Normal AFV video collections">
+                    <a class="video-card" href="blcus-020.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/blcus-020.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">CG / BEILINSON (BLCU) / NORMAL AF</span>
+                            <span class="video-card-title">BLCUS - 020</span>
+                        </span>
+                    </a>
+                    <a class="video-card" href="blcus-028-cg.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/blcus-028-cg.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">CG / BEILINSON (BLCU) / NORMAL AF</span>
+                            <span class="video-card-title">BLCUS – 028 CG</span>
+                        </span>
+                    </a>
+                    <a class="video-card" href="blcus-003-cg.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/blcus-003-cg.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">CG / BEILINSON (BLCU) / NORMAL AF</span>
+                            <span class="video-card-title">BLCUS – 003 CG</span>
+                        </span>
+                    </a>
+                    <a class="video-card" href="blcus-013.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/blcus-013.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">CG / BEILINSON (BLCU) / NORMAL AF</span>
+                            <span class="video-card-title">BLCUS – 013</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="afv-step afv-results" id="afv-cg-blcu-abnormal">
+                <a class="afv-back" href="#afv-filters">Back to filters</a>
+                <p class="afv-step-label">CG / BEILINSON (BLCU) / ABNORMAL AFV</p>
+                <h2>Abnormal AFV</h2>
+                <div class="collection-grid" aria-label="Abnormal AFV video collections">
+                    <a class="video-card" href="blcus-030.html">
+                        <span class="video-thumbnail" style="background-image: url('thumbnails/blcus-030.png');">
+                            <span class="video-play" aria-hidden="true"></span>
+                        </span>
+                        <span class="video-card-content">
+                            <span class="video-card-kicker">CG / BEILINSON (BLCU) / ABNORMAL AF</span>
+                            <span class="video-card-title">BLCUS - 030</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <span>Pulsenmore <span class="footer-separator">/</span> Clinical Ultrasound Library</span>
+        <span>For clinical education</span>
+    </footer>
+    <script src="amniotic-fluid.js"></script>
+</body>
+</html>

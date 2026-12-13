@@ -1,2 +1,135 @@
-Ultrasound Video Library
-Heart Brain Spine Face Abdomen Limbs Other
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081034">
+    <meta name="description" content="Explore the Pulsenmore clinical ultrasound video library.">
+    <title>Ultrasound Video Library | Pulsenmore</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="video-search.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Pulsenmore home">
+<img class="brand-logo" src="assets/logo.png" alt="Pulsenmore">
+            <span class="brand-divider" aria-hidden="true"></span>
+            <span class="brand-label">Clinical Library</span>
+        </a>
+        <span class="header-note"><span class="status-dot" aria-hidden="true"></span> Ultrasound video library</span>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="page-title">
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> PULSENMORE CLINICAL RESOURCE</p>
+            <h1 id="page-title">Ultrasound, <span>made clearer.</span></h1>
+            <p class="hero-copy">A focused library of ultrasound clips and clinical examples, organized to help you find the view you need.</p>
+            <div class="hero-meta">
+                <span class="meta-mark" aria-hidden="true"></span>
+                <span>Choose a category to explore</span>
+            </div>
+            <img class="hero-visual" src="assets/pulsenmore-device.png" alt="Pulsenmore home ultrasound device displaying an ultrasound scan.">
+        </section>
+
+        <section class="library-section" aria-labelledby="categories-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow section-eyebrow">BROWSE THE LIBRARY</p>
+                    <h2 id="categories-title">Clinical categories</h2>
+                </div>
+                <p class="section-caption">Select a collection to view its resources</p>
+            </div>
+
+            <div class="video-search" role="search">
+                <label for="video-search-input">Search videos</label>
+                <div class="video-search-box">
+                    <svg class="video-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                        <path d="m16 16 5 5"></path>
+                    </svg>
+                    <input id="video-search-input" type="search" autocomplete="off" placeholder="Title, category, notes, scan type, or week">
+                </div>
+                <p class="video-search-status" id="video-search-status" aria-live="polite">Search by title, category, notes, scan type, or gestational week.</p>
+                <div class="video-search-results" id="video-search-results" aria-label="Video search results" hidden></div>
+            </div>
+
+            <div class="category-grid">
+                <a class="category-card" href="heart.html">
+                    <span class="card-topline"><span class="card-index">01</span><span class="card-arrow" aria-hidden="true"></span></span>
+                    <span class="category-icon icon-heart" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" focusable="false"><path d="M32 52S9 38.1 9 22.8C9 14.5 19.5 9.1 27.1 16.8L32 22l4.9-5.2c7.6-7.7 18.1-2.3 18.1 6C55 38.1 32 52 32 52Z"/><path class="pulse-line" d="M15 31h9l4-8 7 17 5-9h9"/></svg>
+                    </span>
+                    <span class="category-content">
+                        <span class="card-kicker">FETAL ASSESSMENT</span>
+                        <span class="category-title">Heart</span>
+                        <span class="category-video-count" data-video-category="Heart"></span>
+                        <span class="category-description">Explore cardiac activity and key heart views.</span>
+                    </span>
+                    <span class="card-link">Explore category <span aria-hidden="true">+</span></span>
+                </a>
+
+                <a class="category-card" href="movement.html">
+                    <span class="card-topline"><span class="card-index">02</span><span class="card-arrow" aria-hidden="true"></span></span>
+                    <span class="category-icon icon-movement" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" focusable="false"><circle cx="31" cy="18" r="4"/><path d="m29 23-5 9 7 5 8-2 6 5M24 32l-8 2m15 3-4 9-7 5m11-14 3 9 7 4M43 16l5-4m-2 11 7-1M17 17l-5-3"/></svg>
+                    </span>
+                    <span class="category-content">
+                        <span class="card-kicker">FETAL ASSESSMENT</span>
+                        <span class="category-title">Movement</span>
+                        <span class="category-video-count" data-video-category="Movement"></span>
+                        <span class="category-description">Review examples of fetal movement during scanning.</span>
+                    </span>
+                    <span class="card-link">Explore category <span aria-hidden="true">+</span></span>
+                </a>
+
+                <a class="category-card" href="amniotic-fluid.html">
+                    <span class="card-topline"><span class="card-index">03</span><span class="card-arrow" aria-hidden="true"></span></span>
+                    <span class="category-icon icon-fluid" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" focusable="false"><path d="M32 7C26.7 16 15 28.1 15 39.1a17 17 0 0 0 34 0C49 28.1 37.3 16 32 7Z"/><path class="fluid-line" d="M22 40c2.4 4.3 5.7 6.4 10 6.4s7.6-2.1 10-6.4"/></svg>
+                    </span>
+                    <span class="category-content">
+                        <span class="card-kicker">FETAL ASSESSMENT</span>
+                        <span class="category-title">Amniotic Fluid</span>
+                        <span class="category-video-count" data-video-category="Amniotic Fluid"></span>
+                        <span class="category-description">Browse fluid assessment views and examples.</span>
+                    </span>
+                    <span class="card-link">Explore category <span aria-hidden="true">+</span></span>
+                </a>
+
+                <a class="category-card" href="bpp.html">
+                    <span class="card-topline"><span class="card-index">04</span><span class="card-arrow" aria-hidden="true"></span></span>
+                    <span class="category-icon icon-bpp" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" focusable="false"><rect x="14" y="13" width="36" height="40" rx="4"/><path d="M24 13v-3h16v7H24zM21 26h6m5 0h10M21 34h6m5 0h10m-21 8 3 3 6-7m5 5h10"/></svg>
+                    </span>
+                    <span class="category-content">
+                        <span class="card-kicker">COMBINED ASSESSMENT</span>
+                        <span class="category-title">BPP</span>
+                        <span class="category-video-count" data-video-category="BPP"></span>
+                        <span class="category-description">Find biophysical profile examples and components.</span>
+                    </span>
+                    <span class="card-link">Explore category <span aria-hidden="true">+</span></span>
+                </a>
+
+                <a class="category-card" href="other.html">
+                    <span class="card-topline"><span class="card-index">05</span><span class="card-arrow" aria-hidden="true"></span></span>
+                    <span class="category-icon icon-other" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" focusable="false"><circle cx="32" cy="32" r="21"/><path d="M32 20v24M20 32h24"/></svg>
+                    </span>
+                    <span class="category-content">
+                        <span class="card-kicker">ADDITIONAL RESOURCES</span>
+                        <span class="category-title">Other</span>
+                        <span class="category-video-count" data-video-category="Other"></span>
+                        <span class="category-description">Browse other ultrasound clips and clinical examples.</span>
+                    </span>
+                    <span class="card-link">Explore category <span aria-hidden="true">+</span></span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>Pulsenmore <span class="footer-separator">/</span> Clinical Ultrasound Library</span>
+        <span>For clinical education</span>
+    </footer>
+</body>
+</html>
