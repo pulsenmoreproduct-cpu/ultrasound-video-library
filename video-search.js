@@ -23,6 +23,7 @@
         { title: "BPP -- Heart", href: "heart-bpp.html", category: "Heart", libraryCategory: "Heart", scanType: "CG", notes: "BPP - Heart", week: "29" },
         { title: "Four Chamber Heart View", href: "heart-four-chamber.html", category: "Heart", libraryCategory: "Heart", scanType: "AG", notes: "Four Chamber Heart View", week: "24" },
         { title: "Meirs Case Study", href: "meirs-case-study.html", category: "Amniotic Fluid", libraryCategory: "Amniotic Fluid", scanType: "AG", notes: "Meir | Normal AF", week: "" },
+        { title: "Meir AG", href: "meir-ag.html", category: "Amniotic Fluid", libraryCategory: "Amniotic Fluid", scanType: "AG", notes: "Meir | Normal case", week: "19", videoId: "3NQNAPRA39GG_2_1" },
         { title: "BPP - Movement", href: "movement-bpp.html", category: "Movement", libraryCategory: "Movement", scanType: "CG", notes: "BPP | Movement", week: "29" },
         { title: "High Risk Doppler", href: "other-high-risk-doppler.html", category: "Other", libraryCategory: "Other", scanType: "CG", notes: "High Risk Doppler", week: "32" },
         { title: "Preterm Cord Insertion", href: "other-preterm-cord-insertion.html", category: "Other", libraryCategory: "Other", scanType: "AG", notes: "Preterm Cord Insertion", week: "36" }
@@ -81,6 +82,7 @@
                 `Library category ${video.libraryCategory}`,
                 `Scan type ${video.scanType}`,
                 `Notes ${video.notes}`,
+                video.videoId ? `Video ID ${video.videoId}` : "",
                 video.week ? `Gestational week ${video.week}` : ""
             ].join(" ")).split(/\s+/);
 
