@@ -55,6 +55,11 @@
         return;
     }
 
+    const searchScope = input.closest("[data-search-category]");
+    const scopedCategory = searchScope
+        ? searchScope.getAttribute("data-search-category")
+        : "";
+
     function normalize(value) {
         return value
             .normalize("NFD")
@@ -76,6 +81,10 @@
 
         const terms = query.split(/\s+/);
         const matches = videos.filter((video) => {
+            if (scopedCategory && video.libraryCategory !== scopedCategory) {
+                return false;
+            }
+
             const searchableTokens = normalize([
                 video.title,
                 `Category ${video.category}`,

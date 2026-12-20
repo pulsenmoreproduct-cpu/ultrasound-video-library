@@ -26,6 +26,18 @@
             <p>Find biophysical profile examples, including movement, tone, fluid and practice breathing.</p>
             <p class="category-video-summary" data-video-category="BPP"></p>
         </section>
+        <div class="video-search" role="search" data-search-category="BPP">
+            <label for="video-search-input">Search BPP videos</label>
+            <div class="video-search-box">
+                <svg class="video-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                    <path d="m16 16 5 5"></path>
+                </svg>
+                <input id="video-search-input" type="search" autocomplete="off" placeholder="Title, notes, scan type, or week">
+            </div>
+            <p class="video-search-status" id="video-search-status" aria-live="polite">Search BPP videos by title, notes, scan type, or gestational week.</p>
+            <div class="video-search-results" id="video-search-results" aria-label="BPP video search results" hidden></div>
+        </div>
         <section class="collection-grid" aria-label="BPP videos">
             <a class="video-card" href="bpp-spine.html">
                 <span class="video-thumbnail" style="background-image: url('thumbnails/bpp-spine.jpg');">
